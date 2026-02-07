@@ -291,7 +291,7 @@ local function setDoorState(id, state, lockpick)
 
 		if source then
 			lib.notify(source,
-				{ type = 'error', icon = 'lock', description = state == 0 and 'cannot_unlock' or 'cannot_lock' })
+				{ type = 'error', icon = 'lock', description = state == 0 and locale('cannot_unlock') or locale('cannot_lock') })
 		end
 	end
 
